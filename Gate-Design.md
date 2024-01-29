@@ -33,12 +33,13 @@ A note for future reference is that almost all gates can be modeled with a [CONF
 ***
 
 For all 2 input to 1 output gates (AND,OR,XOR,etc) we can use the same PCB with the only change being the IC that is placed on the board.
-
+<img src="https://github.com/Jetsama/DigitalLogicProject/assets/84877315/b591a1a1-63fe-4b51-9a92-c440f129ec4a" width="300">
 
 ![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/366ef77c-2b6c-4bff-9a83-6a8f3e08ea72)
 ![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/84e2b039-c991-49c1-930d-88af94aeb999)
 
 The 3D model of the standard Gate PCB
+
 
 ![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/47847083-6423-49dc-a980-587e45194bb8)
 
