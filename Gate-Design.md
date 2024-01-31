@@ -25,7 +25,7 @@ The current logic gates planned with design are as follows:
 | NAND | 2I1O | ![#ad63ad](https://placehold.co/15x15/ad63ad/ad63ad.png) `Purple` | [SN74LVC1G00](https://www.ti.com/lit/ds/symlink/sn74lvc1g00.pdf?ts=1706025822934&ref_url=https%253A%252F%252Fwww.mouser.de%252F)| $0.023 @1ku|
 | NOR | 2I1O | ![#4ababa](https://placehold.co/15x15/4ababa/4ababa.png) `Teal` | [SN74LVC1G02](https://www.ti.com/lit/ds/symlink/sn74lvc1g02.pdf?ts=1705997658890&ref_url=https%253A%252F%252Fwww.ti.com%252Fsitesearch%252Fen-us%252Fdocs%252Funiversalsearch.tsp%253FlangPref%253Den-US%2526searchTerm%253DSN74LVC1G02DCKR%2526nr%253D9)| $0.024 @1ku |
 | XNOR | 2I1O | ![#ffc821](https://placehold.co/15x15/ffc821/ffc821.png) `Orange` | NO LVC EQUIVALENT   |
-| Mux | MUX | ![#405F40](https://placehold.co/15x15/405F40/405F40.png) `Pine` | Undecided |
+| Mux | MUX | ![#405F40](https://placehold.co/15x15/405F40/405F40.png) `Pine` | [SN74LVC2G157](https://www.ti.com/lit/ds/symlink/sn74lvc2g157.pdf?ts=1706627511592) |
 
 
 A note for future reference is that almost all gates can be modeled with a [CONFIGURABLE MULTIPLE-FUNCTION GATE](https://www.ti.com/lit/ds/symlink/sn74lvc1g97-q1.pdf?ts=1706029164839&ref_url=https%253A%252F%252Fwww.ti.com%252Flogic-voltage-translation%252Flogic-gates%252Fproducts.html) rather than separate parts. This could be used with jumpers to create the exact same part with different features. I do not feel that is a valid methodology at this time because that many jumper wires may impact the high speed performance or increase the chance of manufacturing issues.
