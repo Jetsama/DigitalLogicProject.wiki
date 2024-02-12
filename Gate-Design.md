@@ -59,5 +59,6 @@ The current constraints on the gate PCB design are as follows:
 * LEDs are x located 8mm off of outline
 * LEDs are y located equally spaced based on pins (ex for 2 pin the offset is 3.75mm)
 * The screw hole is located in the dead center of the PCB (x:155y:87.5)
+* The edge cuts are 7.5mm in and are sized at 2.5mm wide and 1mm tall (so on gate PCB the rectangle is x:147.5y:80.5 to x:150y:81.5)
 
 Other gate PCBs are required because of the NOT and MUX gates. The NOT gate has 1 input rather than 2 and requires a different footprint than the standard 2 input gates. The MUX requires 3 inputs and requires a different footprint from the standard gates. 
