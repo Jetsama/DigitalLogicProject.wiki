@@ -48,6 +48,7 @@ Constraints:
 Using the base locations in this simple diagram, we can define the locations of all important parts.
 
 <img src="https://github.com/Jetsama/DigitalLogicProject/assets/84877315/b591a1a1-63fe-4b51-9a92-c440f129ec4a" width="500">
+![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/65fddf3a-d67e-4bbe-b878-b05f4acdc4c1)
 
 The current constraints on the gate PCB design are as follows:
 * 0.5mm offset for outline (i.e. rather than starting at x:140y:80 the board starts as x:140.5y:80.5) 
