@@ -33,7 +33,7 @@ A note for future reference is that almost all gates can be modeled with a [CONF
 ***
 
 For all 2 input to 1 output gates (AND,OR,XOR,etc) we can use the same PCB with the only change being the IC that is placed on the board.
-<img src="https://github.com/Jetsama/DigitalLogicProject/assets/84877315/b591a1a1-63fe-4b51-9a92-c440f129ec4a" width="300">
+
 
 ![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/366ef77c-2b6c-4bff-9a83-6a8f3e08ea72)
 ![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/84e2b039-c991-49c1-930d-88af94aeb999)
@@ -42,5 +42,20 @@ The 3D model of the standard Gate PCB
 
 
 ![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/47847083-6423-49dc-a980-587e45194bb8)
+
+Constraints:
+
+Using the base locations in this simple diagram, we can define the locations of all important parts.
+
+<img src="https://github.com/Jetsama/DigitalLogicProject/assets/84877315/b591a1a1-63fe-4b51-9a92-c440f129ec4a" width="500">
+
+The current constraints on the gate PCB design are as follows:
+* 0.5mm offset for outline (i.e. rather than starting at x:140y:80 the board starts as x:140.5y:80.5) 
+* Pins are x located 1.5mm off of outline or 2mm off base location (i.e. the left pins are located at x:142)
+* Pins are y located equally spaced apart and for a 2 input gate are spaced as if there were 3 inputs (i.e. 2.5mm from base location for 2 or 3 input gate)
+* Inputs use a 1 pin header and Outputs use a 3 pin header
+* LEDs are x located 8mm off of outline
+* LEDs are y located equally spaced based on pins (ex for 2 pin the offset is 3.75mm)
+* The screw hole is located in the dead center of the PCB (x:155y:87.5)
 
 Other gate PCBs are required because of the NOT and MUX gates. The NOT gate has 1 input rather than 2 and requires a different footprint than the standard 2 input gates. The MUX requires 3 inputs and requires a different footprint from the standard gates. 
