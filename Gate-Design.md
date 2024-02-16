@@ -46,19 +46,19 @@ The 3D model of the standard Gate PCB
 Constraints:
 
 Using the base locations in this simple diagram, we can define the locations of all important parts.
-
+The grid changed to being 16mm spaced rather than 15mm. This is because the smallest allowed size for paneling is 15mm. (need offsets between pieces) 
 <img src="https://github.com/Jetsama/DigitalLogicProject/assets/84877315/b591a1a1-63fe-4b51-9a92-c440f129ec4a" width="700">
 
 ![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/65fddf3a-d67e-4bbe-b878-b05f4acdc4c1)
 
 The current constraints on the gate PCB design are as follows:
-* 0.5mm offset for outline (i.e. rather than starting at x:140y:80 the board starts as x:140.5y:80.5) 
-* Pins are x located 1.5mm off of outline or 2mm off base location (i.e. the left pins are located at x:142)
+* 0 offset for outline (there used to be an outline)
+* Pins are x located 2mm off of outline (i.e. the left pins are located at x:142)
 * Pins are y located equally spaced apart and for a 2 input gate are spaced as if there were 3 inputs (i.e. 2.5mm from base location for 2 or 3 input gate)
 * Inputs use a 1 pin header and Outputs use a 3 pin header
-* LEDs are x located 8mm off of outline
+* LEDs are x located 8.5mm off of outline
 * LEDs are y located equally spaced based on pins (ex for 2 pin the offset is 3.75mm)
 * The screw hole is located in the dead center of the PCB (x:155y:87.5)
-* The edge cuts are 7.5mm in and are sized at 2.5mm wide and 1mm tall (so on gate PCB the rectangle is x:147.5y:80.5 to x:150y:81.5)
+* The edge cuts are 8mm in and are sized at 3mm wide and 1mm tall (so on gate PCB the rectangle is x:147.5y:80 to x:150y:81)
 
 Other gate PCBs are required because of the NOT and MUX gates. The NOT gate has 1 input rather than 2 and requires a different footprint than the standard 2 input gates. The MUX requires 3 inputs and requires a different footprint from the standard gates. 
