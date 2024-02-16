@@ -8,7 +8,7 @@ All gates will use the following specifications (this allows all 2 input 1 outpu
 * Use [TI LVC](https://www.ti.com/lit/ug/scba010/scba010.pdf?ts=1705953332253&ref_url=https%253A%252F%252Fwww.google.com%252F) parts
 
 ![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/493fc9b2-6f1d-4d90-8003-106a1f3e61ed)
-* Use two 7mm [Snap Button](http://www.gondola.co.jp/en/pdf/1-1standardsnap.pdf#toolbar=0) spaced 15mm apart.
+* Use two 7mm [Snap Button](http://www.gondola.co.jp/en/pdf/1-1standardsnap.pdf#toolbar=0) spaced 16mm apart.
 * 3D modeled casing that resembles the symbol associated with the gate
 
 
