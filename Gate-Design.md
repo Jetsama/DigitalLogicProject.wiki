@@ -62,3 +62,15 @@ The current constraints on the gate PCB design are as follows:
 * The edge cuts are 8mm in and are sized at 3mm wide and 1mm tall (so on gate PCB the rectangle is x:147.5y:80 to x:150y:81)
 
 Other gate PCBs are required because of the NOT and MUX gates. The NOT gate has 1 input rather than 2 and requires a different footprint than the standard 2 input gates. The MUX requires 3 inputs and requires a different footprint from the standard gates. 
+
+NOT Gate PCB
+
+![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/f81bf932-31f4-481c-ab6d-6a4e8986c879)
+![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/c19984dd-ad00-40e8-8dd1-f504fb4f5965)
+
+MUX Gate PCB
+
+![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/baf0e4c0-8e21-43bc-892a-7440329bd4a8)
+![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/41c2b3bd-d558-4e7a-ba2d-5b4af9882835)
+
+
