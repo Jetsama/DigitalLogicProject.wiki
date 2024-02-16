@@ -1,5 +1,5 @@
 The board is easily expandable and customizable. The standards are below:
-* Each pin in 15mm away from its neighbor
+* Each pin in 16mm away from its neighbor
 * Every other pin is powered with GND or VCC
 > This allows any gate connected to the board to guarantee power
 * Edge guards to protect against metal cuts
