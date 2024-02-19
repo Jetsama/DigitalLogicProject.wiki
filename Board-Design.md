@@ -2,13 +2,24 @@ The board is easily expandable and customizable. The standards are below:
 * Each pin in 16mm away from its neighbor
 * Every other pin is powered with GND or VCC
 > This allows any gate connected to the board to guarantee power
-* Edge guards to protect against metal cuts
 * 5V barrel connector for supplying power between the boards
 
 
 ***
+## PCB Board
 
 
-The standard board will be 0.5ft by 1ft (TODO:calculate a more accurate size of board), this will equal 152.4mm by 304.8mm (TODO INCLUDE safety edges) which will use to create a matrix of 10x20 of 7mm buttons (200 total).
+The easiest way to create the board (and the version planned in rev1) is to use a PCB with all the connections. This is because no manufacturing has to be done by the school or individual. This is most likely less cost effective than creating a manufactured board from raw materials.
 
-This board can be expanded by including more area, though a new edge guard will need to be created.
+The PCB design contains a 6 by 6 pin grid and connects to itself to create a larger board. Each board is a copy and contains the connections for 5 volt power via barrel connection but this is only uses on one of the boards.
+
+![](https://github.com/Jetsama/DigitalLogicProject/blob/main/Diagrams/MultiPCBBoardDesign.drawio.png)
+
+
+![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/193c524c-174c-42e6-ba76-3853a8a21c9d)
+Work in progress
+![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/8e1c1c2e-6d3f-4de5-b0f7-2ec317d12c75)
+
+## Manufacturing board
+
+The planned way of creating the board for large scale manufacturing uses metal sheets rather than PCBs. This will hopefully reduce costs and provide a stronger more reliable board.
