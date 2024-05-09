@@ -21,3 +21,12 @@ For more information check the [Wiki page on the board](https://github.com/Jetsa
 
 The booklet will go through the design and logic behind basic building blocks of digital logic and computers. It will include puzzles and problems for the student to solve and create adders, multiplexers, decoders, and eventually the Arithmetic logic unit (ALU). It will be created using drawIO for diagrams and latex for organization.
 
+## Version 1 Example
+<img src="https://github.com/Jetsama/DigitalLogicProject/assets/84877315/0da01723-2d15-4259-9d06-0e5036128c86" width="400">
+<img src="https://github.com/Jetsama/DigitalLogicProject/assets/84877315/d62de7e5-9a86-4d2f-86e0-6ec05e3ca49d" width="400">
+
+This shows the first working version that was created. It has many issues due too floating inputs and because the input PCB was incorrect there is no way of inputting other than using gates.
+This design shows a simple gated NOR Latch. At the bottom we are using the two OR gates for propigating the signal of Enable and Data. The AND and NOT gates are used to get logic high and logic low. 
+
+
+
