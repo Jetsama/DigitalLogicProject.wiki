@@ -8,7 +8,7 @@ The board is easily expandable and customizable. The standards are below:
 
 
 ***
-## PCB Board
+## PCB Design:
 
 
 The easiest way to create the board (and the version planned in rev1) is to use a PCB with all the connections. This is because no manufacturing has to be done by the school or individual. This is most likely less cost effective than creating a manufactured board from raw materials.
@@ -26,6 +26,8 @@ Updated Design:
 
 ![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/2c0179a3-0df5-4e42-87d8-ef894352e38d)
 ![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/e205a8d6-f39a-434c-9b9d-7debd171a101)
+
+<img src="https://github.com/Jetsama/DigitalLogicProject/assets/84877315/bc3ab162-8d8d-4db0-b3ca-33dbc1220496" width="400">
 
 ## Updates for REV 2
 * Add mounting holes that allow the PCB to be screwed into a plastic sheet that would sit below.
