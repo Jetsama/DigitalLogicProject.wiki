@@ -15,10 +15,12 @@ The PCB design contains a 6 by 6 pin grid and connects to itself to create a lar
 
 ![](https://github.com/Jetsama/DigitalLogicProject/blob/main/Diagrams/MultiPCBBoardDesign.drawio.png)
 
-
+Most Basic Design:
 ![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/193c524c-174c-42e6-ba76-3853a8a21c9d)
-Work in progress
 ![image](https://github.com/Jetsama/DigitalLogicProject/assets/84877315/8e1c1c2e-6d3f-4de5-b0f7-2ec317d12c75)
+
+Updated Design:
+
 
 ## Manufacturing board
 
